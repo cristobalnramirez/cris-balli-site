@@ -42,7 +42,7 @@ Tags: Spatial Data, Historical GIS, Racial Geography, Public Tool
 - A filterable, map-based directory of Buddhist monasteries, temples, and practice centers across the Americas
 - Searchable by tradition, retreat offerings, visitor accessibility, and language
 - Nothing like it exists in modern, usable form. Built as a public good
-Live Site: https://cristobalnramirez-ship-it.github.io/buddhist-monastery-directory/
+Live Site: https://cristobalnramirez.github.io/buddhist-monastery-directory/
 Tags: Mapping, Buddhist Practice, Public Tool
 
 **Zeitgeist Scanner** (Active)
@@ -114,5 +114,5 @@ My honors thesis in Comparative Literature at Cornell, *No Hay Nada de Ruinas: C
 ## Contact
 
 - Email: cristobalnramirez@gmail.com
-- GitHub: https://github.com/cristobalnramirez-ship-it
+- GitHub: https://github.com/cristobalnramirez
 - Substack: https://cristobalramirez.substack.com

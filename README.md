@@ -17,9 +17,9 @@ Live at `cristobalramirez.dev` (Netlify, linked to this repo; every push to `mai
 Drop the folder onto any static host:
 
 **GitHub Pages**
-1. Push to this repo (`cristobalnramirez-ship-it/cris-balli-site`)
+1. Push to this repo (`cristobalnramirez/cris-balli-site`)
 2. Settings → Pages → deploy from `main` branch, root `/`
-3. Live at `https://cristobalnramirez-ship-it.github.io/cris-balli-site/`
+3. Live at `https://cristobalnramirez.github.io/cris-balli-site/`
 
 **Netlify / Vercel**
 1. Drag-and-drop the folder, or connect the repo

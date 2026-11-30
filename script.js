@@ -37,7 +37,7 @@ const projects = [
     ],
     findings: null,
     ethics: null,
-    links: { "Live Site": "https://cristobalnramirez-ship-it.github.io/buddhist-monastery-directory/" },
+    links: { "Live Site": "https://cristobalnramirez.github.io/buddhist-monastery-directory/" },
   },
   // --- Active ---
   {
