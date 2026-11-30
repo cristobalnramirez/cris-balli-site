@@ -16,11 +16,47 @@ const projects = [
       "What did federal appraisers see when they looked at your neighborhood in 1938?",
     architecture: [
       "Interactive map displaying HOLC redlining data across American cities \u2014 the original grades, the original language, the original racial calculus",
-      "A companion to the inequality mapping projects that layer census data, highway construction, flood zones, and pollution exposure on top to show what happened next",
+      "A companion to the Houston and Brownsville inequality maps, which layer freeways, floodplains, mortgage lending, and home ownership on top to show what happened next",
     ],
     findings: null,
     ethics: null,
     links: { "Live Site": "https://american-redlining-atlas.netlify.app/" },
+  },
+  {
+    id: "houston-map",
+    name: "Houston Inequality Map",
+    subtitle: null,
+    status: "live",
+    tags: ["Spatial Data", "Historical GIS", "Housing", "Public Tool"],
+    question:
+      "Where did 1937 redlining, the freeways, and the floodplains fall in Houston, and who owns the homes there now?",
+    architecture: [
+      "Layers the 1937 HOLC grades with the eight freeways built through Houston\u2019s Black and Mexican-American neighborhoods, FEMA floodplains, and current Census income and race data",
+      "Mortgage lending (HMDA 2023\u20132025) and single-family ownership from appraisal-district records, with the ownership count checked against the Kinder Institute\u2019s",
+      "A timeline of 21 sourced events, 1937\u20132022",
+      "Modeled historical census values and sample pollution sites were removed because they were not real data",
+    ],
+    findings: null,
+    ethics: null,
+    links: { "Live Map": "https://cristobalnramirez.github.io/houston-inequality-map/", "GitHub": "https://github.com/cristobalnramirez/houston-inequality-map" },
+  },
+  {
+    id: "brownsville-map",
+    name: "Brownsville Inequality Map",
+    subtitle: null,
+    status: "live",
+    tags: ["Housing", "Public Records", "Texas-Mexico Border", "Public Tool"],
+    question:
+      "Who owns the homes in Brownsville and Cameron County, and who gets the mortgages?",
+    architecture: [
+      "Ownership of 108,915 single-family homes from the Cameron Appraisal District: companies, absentee and out-of-state owners",
+      "Mortgage lending (HMDA 2023\u20132025), home values and rents, and Census income and ethnicity by tract",
+      "Built on the same pipeline and definitions as the Houston map, so the two can be compared",
+      "Brownsville had no 1930s HOLC map, so there is no redlining layer",
+    ],
+    findings: null,
+    ethics: null,
+    links: { "Live Map": "https://cristobalnramirez.github.io/brownsville-inequality-map/", "GitHub": "https://github.com/cristobalnramirez/brownsville-inequality-map" },
   },
   {
     id: "monastery-directory",
