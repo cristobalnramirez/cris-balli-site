@@ -59,6 +59,24 @@ const projects = [
     links: { "Live Map": "https://cristobalnramirez.github.io/brownsville-inequality-map/", "GitHub": "https://github.com/cristobalnramirez/brownsville-inequality-map" },
   },
   {
+    id: "who-decides",
+    name: "Who Decides? / \u00bfQui\u00e9n decide?",
+    subtitle: null,
+    status: "live",
+    tags: ["Public Records", "Rio Grande Valley", "Bilingual", "Public Tool"],
+    question:
+      "When and where do outside projects in the Rio Grande Valley get approved, permitted, financed, or taxed?",
+    architecture: [
+      "A bilingual calendar of deadlines, hearings, and votes for Rio Grande LNG, Texas LNG, and Starbase, across FERC, TCEQ, Cameron County, the Port of Brownsville, the City of Starbase, and the Texas Legislature",
+      "FERC notices refresh daily from the Federal Register API; the other bodies are collected semi-automatically or by hand",
+      "Items stay labeled Unverified until a person checks them against the source",
+      "Subscribable calendar feeds in English and Spanish",
+    ],
+    findings: null,
+    ethics: null,
+    links: { "Live Site": "https://cristobalnramirez.github.io/who-decides/", "GitHub": "https://github.com/cristobalnramirez/who-decides" },
+  },
+  {
     id: "monastery-directory",
     name: "Buddhist Monastery Directory",
     subtitle: null,

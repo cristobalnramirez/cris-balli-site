@@ -57,6 +57,16 @@ Live Map: https://cristobalnramirez.github.io/brownsville-inequality-map/
 GitHub: https://github.com/cristobalnramirez/brownsville-inequality-map
 Tags: Housing, Public Records, Texas-Mexico Border, Public Tool
 
+**Who Decides? / ¿Quién decide?** (Live)
+"When and where do outside projects in the Rio Grande Valley get approved, permitted, financed, or taxed?"
+- A bilingual calendar of deadlines, hearings, and votes for Rio Grande LNG, Texas LNG, and Starbase, across FERC, TCEQ, Cameron County, the Port of Brownsville, the City of Starbase, and the Texas Legislature
+- FERC notices refresh daily from the Federal Register API; the other bodies are collected semi-automatically or by hand
+- Items stay labeled Unverified until a person checks them against the source
+- Subscribable calendar feeds in English and Spanish
+Live Site: https://cristobalnramirez.github.io/who-decides/
+GitHub: https://github.com/cristobalnramirez/who-decides
+Tags: Public Records, Rio Grande Valley, Bilingual, Public Tool
+
 **Buddhist Monastery Directory** (Live)
 "Where are the monasteries?"
 - A filterable, map-based directory of Buddhist monasteries, temples, and practice centers across the Americas
