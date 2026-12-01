@@ -196,19 +196,6 @@ const projects = [
     ethics: null,
     links: {},
   },
-  {
-    id: "erowid",
-    name: "Erowid Cartographer",
-    subtitle: null,
-    status: "planned",
-    tags: ["Embeddings", "Taxonomy", "Phenomenology"],
-    question:
-      "How do people describe altered states in their own words, and how do those first-person accounts get sorted into categories? A study of tens of thousands of reports.",
-    architecture: null,
-    findings: null,
-    ethics: null,
-    links: {},
-  },
   // --- Archived ---
   {
     id: "mantis",

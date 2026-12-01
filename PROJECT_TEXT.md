@@ -1,6 +1,6 @@
 # Cristobal Ramirez — Site Text
 
-Exact wording from the portfolio site as of 2026-11-30.
+Exact wording from the portfolio site as of 2026-12-01.
 
 ---
 
@@ -117,10 +117,6 @@ Tags: Contemplative Tech, Automation, Buddhist Practice
 **Red Book Engine** (Planned)
 "Jung’s Red Book puts images and text in conversation. When do they contradict each other?"
 Tags: Cross-Modal, Jung, Image Analysis
-
-**Erowid Cartographer** (Planned)
-"How do people describe altered states in their own words, and how do those first-person accounts get sorted into categories? A study of tens of thousands of reports."
-Tags: Embeddings, Taxonomy, Phenomenology
 
 **Mantis** (Archived)
 "A prediction market trading bot that reads cultural signals from emergent discourse on Reddit and 4chan to estimate probability on live markets. Built with a risk manager, exit logic, and a dry-run mode. The question it raises: if you can model cultural emergence well enough to trade on it, what are the ethics of doing so?"
